@@ -1,0 +1,354 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: SpotifyMixUI, CircularSp, Helvetica, Arial, sans-serif;
+}
+nav{
+    /* border: 2px solid red; */
+    height: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+
+}
+nav ol li:hover{
+    cursor: pointer;
+    color:#1ed760;
+}
+#d1{
+    /* border:2px solid green; */
+    width: 45%;
+}
+#d1 svg{
+    height: 35px;
+    fill: white;
+    cursor: pointer;
+}
+
+#d2{
+    /* border:2px solid; */
+    width: 40%;
+
+}
+#d2 ol{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    font-size: 16px;
+}
+.span1{
+    color: #919496;
+
+}
+.span1:hover{
+    color: #1ed760;
+}
+
+main{
+    /* border:2px solid red; */
+    height: 530px;
+    background: url("./assests/image1.jpeg") center 40%/ 100%;
+    background-repeat: no-repeat;
+   
+}
+main h1{
+    color: white;
+    text-align: center;
+    font-size: 60px;
+    letter-spacing: -1px;
+}
+main div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main button{
+    height: 50px;
+    width: 150px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+}
+#sec1{
+    /* border: 2px solid red; */
+    height: 550px;
+}
+#sec1 h1{
+    text-align: center;
+    font-weight: 600;
+    font-size: 40px;
+}
+#sec1 aside{
+    /* border: 2px solid red; */
+    height: 400px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+#sec1 aside div{
+    /* border: 2px solid green; */
+    height: 400px;
+    width: 240px;
+    text-align: center;
+
+}
+#sec1 p{
+    line-height: 25px;
+}
+#sec2{
+    /* border:2px solid red; */
+    height: 450px;
+    background-color: green;
+    background: url("./assests/man.png") center bottom rgb(30, 215, 96);;
+    background-repeat: no-repeat;
+
+}
+#sec2 h1{
+    font-size: 38px;
+    font-weight: 700;
+    color: black;
+    text-align: center;
+    letter-spacing: -2px;
+}
+#sec8{
+    /* border: 2px solid red; */
+    height: 500px;
+
+}
+#sec8 h1{
+    text-align: center;
+    font: 600;
+    font-size: 40px;
+    letter-spacing: -2px;
+}
+#sec8 aside{
+    /* border: 2px solid; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#sec8 div{
+    /* border: 2px solid green; */
+    width: 80%;
+}
+#sec8 aside summary{
+    list-style: none;
+    height: 70px;
+    padding: 25px;
+    font-weight: bold;
+    font-size: 18px;
+    border-bottom: 1px solid aliceblue;
+}
+#sec8 summary:hover{
+    background-color: aliceblue;
+    text-decoration: underline;
+    cursor: pointer;
+}
+#c1{
+    color: green;
+}
+#sec8 .p1{
+    margin-left: 3%;
+}
+
+.c2{
+    color: green;
+}
+.s1{
+    color: green;
+}
+#sec8 aside summary span{
+    float: right;
+   
+}
+#sec3{
+    /* border: 2px solid green; */
+    height: 450px;
+    background: url(./assests/women.jpeg) 1% 1% / 100% 453px;
+    background-repeat: no-repeat;
+}
+#sec3 h1{
+    font-weight: 700;
+    font-size: 50px;
+    text-align: center;
+    color: white;
+}
+#sec3 div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#sec3 div button{
+    height: 50px;
+    width: 150px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+    border: 1px solid white;
+
+}
+footer{
+    /* border:2px solid green; */
+    height: 650px;
+    background-color: black;
+    color: white;
+    position: relative;
+    
+}
+footer #subdiv{
+    /* border:2px solid; */
+    height: 500px;
+    display: flex;
+    gap:60px;
+    margin-left: 6%;
+}
+
+#f1 svg{
+    height: 30px;
+    fill: white;
+    cursor: pointer;
+}
+.f2 ol{
+    list-style: none;
+    line-height: 35px;
+    text-transform: capitalize;
+    cursor: pointer;
+    
+}
+.f2 ol li:first-child{
+    color: #919496;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    cursor: ns-resize;
+    
+}
+.f2 ol li+li:hover{
+    color: green;
+}
+#f3 ol{
+    list-style: none;
+    padding-top: 8px;
+    text-transform: capitalize;
+    cursor: pointer;
+}
+#f3 span{
+    color: #919496;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    cursor: ns-resize;
+}
+#f3 ol li:hover{
+    color: green;
+}
+#f4{
+    /* border:2px solid red; */
+    height: 100px;
+   width: 200px;
+   display: flex;
+   gap: 20px;
+  text-align: center;
+  cursor: pointer;
+  margin-top: 30px;
+
+}
+
+#foot{
+   /* border: 2px solid red; */
+   height: 200px;
+   position: absolute;
+   bottom:10%;
+   color: white;
+   margin-top: 50px;
+  
+ 
+}
+#foot ol{
+    list-style: none;
+    display: flex;
+    gap:20px;
+    color: #919496;
+    text-transform: capitalize;
+    letter-spacing: -0.5px;
+    margin-left: 70px;
+    font-size: 15px;
+    font-weight: 400;
+}
+#foot ol li:hover{
+    color: #1ed760;;
+    cursor: pointer;
+}
+#list1{
+    /* border:2px solid green; */
+    height: 60px;
+    margin-left: 10px;
+    width: 210px;
+    margin-top: -10px;
+    color: #919496;
+
+}
+#foot{
+    display: flex;
+
+}
+#li1 img{
+    height: 30px;
+    width: 30px;
+    padding-bottom: 15px;
+}
+#li2 img{
+    height: 15px;
+    width: 15px;
+   
+}
+#li2{
+    margin-left: 90px;
+    margin-top: -55px;
+  
+}
+#li2  #target{
+    font-size: 12px;
+    padding-bottom: 4px;
+    cursor: pointer;
+ 
+}
+#li2 h3{
+    font-weight: 50;
+    font-size: 10px;
+}
+#instagram{
+    /* border:1px solid white; */
+    border-radius: 50%;
+    height: 40px;
+    background-color: #555555;
+    width: 25%;
+    padding: 8px;
+}
+#twitter{
+    border-radius: 50%;
+    height: 40px;
+    background-color: #555555;
+    width: 25%;
+    padding: 8px;
+   
+}
+#facebook{
+    border-radius: 50%;
+    height: 40px;
+    background-color: #555555;
+    width: 25%;
+    padding: 8px;
+   
+}

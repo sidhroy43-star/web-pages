@@ -1,0 +1,27 @@
+*{
+    padding: 0%;
+    margin:0%;
+    box-sizing: border-box;
+}
+nav{
+    border:2px solid black;
+    height: 50px;
+    
+}
+nav ol{
+    border:2px solid black;
+    height: 50px;
+    display: flex;
+    list-style: none;
+    align-items: center;
+    justify-items: center;
+    justify-content: space-around;
+    
+}
+section div{
+    border:2px solid black;
+    height: 150px;
+    width: 150px;
+    transform: rotate(36deg);
+  
+}

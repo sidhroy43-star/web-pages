@@ -1,0 +1,716 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: iStock Maquette, helvetica, arial, sans-serif;
+}
+nav{
+    /* border:2px solid; */
+    height: 100px;
+    background-color: black;
+    color: white;
+    display: flex;
+}
+
+#firstnav{
+    /* border: 2px solid; */
+    height: 70px;
+    width: 10%;
+    padding-left: 30px;
+    padding-top: 20px;
+    align-content: center;
+}
+#firstnav img{
+    height: 30px;
+    justify-content: end;
+}
+#centernav{
+    /* border:2px solid; */
+    height: 100px;
+    width: 50%;
+    font-weight: 400;
+    font-size: 15px;
+
+
+   
+}
+#centernav ol{
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 33px;
+  
+   
+    
+}
+#endnav{
+    /* border:2px solid; */
+    height: 100px;
+    width: 30%;
+    margin-left: 50px;
+    margin-left: 150px;
+}
+#endnav ol{
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 33px;
+   
+}
+#endnav ol li button{
+    border: 1px solid black;
+    padding: 6px 20px 10px 20px;
+    background-color: #02a388;
+    border-radius: 7%;
+    
+}
+#endnav ol li button:hover{
+    color: aquamarine;
+    cursor: pointer;
+
+}
+#centernav ol li img{
+    color: white;
+
+}
+
+
+
+
+#sec1{
+    /* border:2px solid red; */
+    height: 500px;
+    background-image: url("./assests1/sec1.jpg");
+    background-position: 50%;
+    background-size: cover;
+}
+#maindiv{
+    /* border: 2px solid green; */
+    height: 70px;
+    width: 95%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 30px;
+   
+}
+#d1{
+    /* border:2px solid green; */
+    height: 70px;
+    width: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: black;
+    background-color: white;
+}
+#d1 img{
+    height: 30px;
+    font-size: 30px;
+
+
+}
+#d2{
+    /* border: 2px solid brown; */
+    height: 70px;
+    width: 15%;
+
+}
+#d2 #in1{
+    height: 70px;
+    width: 500%;
+    padding-left: 10px;
+    font-weight: 500;
+    font-size: 18px;
+    word-spacing: 2px;
+}
+#d3{
+    /* border: 2px solid green; */
+    height: 70px;
+    width: 14%;
+    background-color: white;
+    color: black;
+    display: flex;
+    gap:10px;
+    margin-left: 56%;
+    padding-bottom: 30px;
+    
+  
+    
+}
+#d3 img{
+    padding-left: 40px;
+    padding-top: 20px;
+}
+#d3 #slash{
+    padding-left: 40px;
+    padding-top: 20px;
+    font-size: larger;
+
+}
+
+
+#btn{
+    /* border: 2px solid hotpink; */
+    height: 50px;
+    width: 10%;
+    text-align: center;
+   
+}
+#btn1{
+    border:2px solid white;
+    height: 25px;
+    width: 50px;
+    font-size: 12px;
+    border-radius: 35px;
+}
+#para1{
+    font-family: iStock Maquette, helvetica, arial, sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    color: white;
+
+}
+#para2{
+    font-weight: 400;
+    color: white;
+    font-size: 15px;
+
+}
+#btn2{
+    border: 2px solid #fe423f;
+    font-size: 16px;
+    height: 50px;
+    width: 150px;
+    background-color: red;
+    color: white;
+    font-weight: 400;
+    font-size: 10px;
+
+
+}
+#para3{
+    color: white;
+    font-weight: 400;
+    font-size: 12px;
+}
+#d4{
+    justify-items: center;
+  
+}
+main{
+    /* border:2px solid red; */
+    height: 550px;
+    background-color: #f5f5f5;
+}
+main h2{
+    text-align: center;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.5;
+    
+}
+main h2 #s1{
+    color: #02a388;
+    font-weight: 500;
+}
+#images{
+    /* border:2px solid red; */
+    height: 300px;
+    /* width: 96%; */
+    /* margin-left: 2%; */
+    
+   
+  
+}
+#images div{
+    /* border: 2px solid green; */
+    height: 200px;
+    width: 250px;
+    margin-left: 25px;
+   
+    
+}
+#image1{
+    background-image: url("./assests1/camel.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: inline-flex;
+   justify-content: space-evenly;
+
+}
+#image1:hover{
+    cursor: pointer;
+    
+    
+}
+#image2{
+    background-image: url("./assests1/chef.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: inline-flex;
+
+}
+#image3{
+    background-image: url("./assests1/laptop.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: inline-flex;
+
+}
+#image4{
+    background-image: url("./assests1/satelite.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: inline-flex;
+
+}
+#sec2{
+    /* border:2px solid green; */
+    height: 800px;
+}
+#main2{
+    /* border: 2px solid; */
+    height: 800px;
+    display: flex;
+  
+}
+#left{
+    /* border: 2px solid red; */
+    height: 800px;
+    width: 50%;
+}
+#left h1{
+    font-weight: 400;
+    font-size: 24px;
+    margin-left: 20px;
+}
+#left p{
+    font-weight: 400;
+    font-size: 16px;
+   line-height: 1.5;
+   color: gray;
+   margin-left: 20px;
+}
+.main3{
+    display: flex;
+  
+}
+
+.spa{
+   color: green;
+
+}
+.main3 .content {
+    font-weight: 400;
+    font-size: 16px;
+}
+.spa:hover{
+    cursor: pointer;
+}
+.main3 .content h1{
+    font-weight: 400;
+    font-size: 16px;
+
+}
+.main3 .content p{
+    font-weight: 400;
+    font-size: 10px;
+}
+
+
+#right{
+    /* border: 2px solid brown; */
+    height: 700px;
+    width: 50%;
+    background-image: url("./assests1/video1.png");
+    background-position: center;
+    background-repeat: no-repeat;
+   
+    
+}
+#right video{
+    /* border:2px solid red; */
+    height: 180px;
+    /* width: 60%; */
+    margin-top: 250px;
+    margin-left: 120px;
+
+}
+#sec3{
+    /* border: 2px solid green; */
+    height: 800px;
+    background-color: whitesmoke;
+}
+#sec3 h1{
+    text-align: center;
+}
+#sec3 p{
+    text-align: center;
+}
+#card1{
+    /* border: 2px solid red; */
+    height: 700px;
+    display: flex;
+    background-color: whitesmoke;
+
+  
+  
+}
+#left1{
+    /* border: 2px solid green; */
+    height: 600px;
+    width: 60%;
+    display: grid;
+    grid-template-columns: 220px 220px;
+    grid-template-rows: 220px 220px;
+     row-gap: 90px;
+     column-gap: 120px;
+     margin-left: 40px;
+     
+   
+  
+
+}
+#right1{
+    /* border:2px solid purple; */
+    height: 500px;
+    width: 30%;
+}
+.fig1{
+    border:1px solid #a8b2b1;
+    height: 280px;
+    width:315px;
+    background-color: #ffffff;
+    
+
+}
+.fig1 img{
+    height: 200px;
+    color: black;
+    margin-left: 15px;
+    margin-top: 10px
+  
+}
+.fig1 figcaption{
+    color: black;
+   text-align: center;
+   margin-top: 10px;
+}
+.fig1 img:hover{
+    cursor: pointer;
+}
+.fig2 img{
+    height: 560px;
+    width: 90%;
+    color: black;
+    margin-left: 15px;
+    margin-top: 1px
+  
+}
+.fig2{
+    border:1px solid #a8b2b1;
+    background-color: white;
+    color: black;
+}
+.fig2 figcaption{
+    color: black;
+   text-align: center;
+   padding-bottom: 5px;
+}
+#heart{
+    color: #fe423f;
+  
+}
+
+
+#side1{
+    /* border: 2px solid #02a388; */
+    height: 300px;
+    font-size: 14px;
+    background-color: whitesmoke;
+}
+#mainlist{
+    display: flex;
+    gap:60px;
+    margin-left: 80px;
+
+}
+.first ol{
+    list-style: none;
+    color: #02a388;
+
+}
+.first ol li:hover{
+    cursor: pointer;
+    color:lightseagreen
+}
+
+#sec5{
+    /* border: 2px solid blue; */
+    height: 550px;
+    background-color: whitesmoke;
+}
+#main4{
+    /* border:2px solid red; */
+    height: 450px;
+    display: flex;
+    justify-content: space-around;
+    
+}
+#leftimage{
+    /* border: 1px solid gray; */
+    height: 450px;
+     width: 55%;
+    background-image: url("./assests1/mann.png");
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+#leftimage:hover{
+    cursor: pointer;
+    transform: scale(1.04);
+}
+#leftimage h1{
+    font-weight: 700;
+    font-size: 30px;
+    text-transform: uppercase;
+    color: white;
+    margin-left: 25px;
+ 
+}
+#leftimage p{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.5;
+    color: yellow;
+    text-transform: uppercase;
+    word-spacing: 5px;
+    margin-left: 10px;
+}
+#rightimage{
+    /* border: 2px solid gray; */
+    height: 500px;
+    width: 35%;
+    background-image: url("./assests1/comp.jpg");
+    background-position: top;
+    background-repeat: no-repeat;
+    margin-top: 35px;
+    
+}
+#rightimage h2{
+    font-weight: 500;
+    font-size: 20px;
+    word-spacing: 2px;
+    margin-left: 20px;
+
+}
+#rightimage p{
+    font-weight: 400;
+    font-size: 15px;
+    word-spacing: 2px;
+    margin-left: 20px;
+    line-height: 1.5;
+}
+#rightimage:hover{
+    cursor: pointer;
+}
+#sec7{
+    /* border: 2px solid brown; */
+    height: 550px;
+    background-color: whitesmoke;
+}#sec7 h1{
+    font-weight: 400;
+    font-size: 25px;
+    text-align: center;
+}
+#sec7 p{
+    text-align: center;
+    font-family: 300;
+    font-size: 16px;
+    word-spacing: 2px;
+    color: #0c0d0d;
+}
+#main9{
+    /* border: 2px solid green; */
+    height: 400px;
+    display: flex;
+    gap: 30px;
+    background-color: whitesmoke;
+   
+}
+#main9 div{
+    border: 2px solid #a8b2b1;
+    height: 350px;
+    width: 350px;
+    margin-left: 20px;
+    margin-top: 25px;
+    transition: 400ms;
+    background-color: white;
+
+}
+.figure{
+    height: 295px;
+    width: 320px;
+}
+.figure img:hover{
+    cursor: pointer;
+    transform: scale(1.04);
+    filter:brightness(1);
+  
+    
+ 
+
+}
+
+.figure img{
+    height: 295px;
+    width: 310px;
+    margin-top: 8px;
+    margin-left: 8px;
+}
+.figure figcaption{
+    margin-top: 10px;
+    margin-left: 100px;
+    text-transform: capitalize;
+
+}
+footer{
+    /* border:2px solid yellowgreen; */
+    height: 700px;
+    background-color: #474747;
+    
+}
+footer #nav1{
+    border: 2px solid black;
+    height: 100px;
+    background-color: black;
+    color: white;
+}
+#nav1 h1{
+    font-weight: 700;
+    font-size: 20px;
+    word-wrap: 2px;
+    text-transform: capitalize;
+     padding:40px;
+     text-align: center;
+     padding-left: 250px;
+}
+#nav1 h1 #span1{
+    color: #02a388;
+    font-weight: 800;
+}
+#main6{
+    /* border:2px solid red; */
+    height: 250px;
+    width: 25%;
+    margin-left: 35px;
+   
+}
+#input1 input{
+    height: 30px;
+    color: white;
+    background-color: #474747;
+    border: 1px solid white;
+   
+}
+#input1 input:hover{
+    background-color: gray;
+    cursor: pointer;
+}
+#log:hover{
+    cursor: pointer;
+}
+#list2{
+    /* border: 2px solid green; */
+    width: 50%;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+}
+#list2 ol{
+    list-style: none;
+}
+#list2 ol li:first-child{
+    color:grey;
+    text-transform: capitalize;
+    cursor: e-resize;
+
+}
+#list2 ol li:hover{
+   
+    color: #02a388;
+    cursor: pointer;
+}
+#aside11{
+    display: flex;
+   
+}
+#logos1{
+    /* border:2px solid purple; */
+    width: 25%;
+    text-align: center;
+    font-weight: 600;
+    font-size: 20px;
+    display: flex;
+    gap:15px;
+    margin-top: 20px;
+   margin-left: 30px;
+  
+}
+
+
+#facebook{
+    border:1px solid white;
+   padding: 5px;
+    width: 15%;
+    height: 30px;
+    border-radius: 10%;
+    background-color: gray;
+    color: white;
+    
+}
+#facebook:hover{
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+}
+#twitter{
+    border:1px solid white;
+    border-radius: 10%;
+    width: 15%;
+    height: 30px;
+    background-color: gray;
+    padding: 5px;
+}
+#twitter:hover{
+    background-color: skyblue;
+    color: white;
+    cursor: pointer;
+}
+#instagram{
+    border:1px solid white;
+    border-radius: 10%;
+    height: 30px;
+   background-color: gray;
+    width: 15%;
+    padding: 5px;
+    
+}
+#instagram:hover{
+    background-color: palevioletred;
+    color: white;
+    cursor: pointer;
+}
+#div2 h1{
+    font-weight: 400;
+    font-size: 12px;
+    text-align: center;
+    color: white;
+}
+

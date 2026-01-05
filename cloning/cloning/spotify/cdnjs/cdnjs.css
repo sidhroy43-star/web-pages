@@ -1,0 +1,144 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: "Ubuntu", sans-serif;
+}
+nav{
+    border:2px solid black;
+    height: 80px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+   
+}
+#leftdiv{
+    /* border:2px solid red; */
+    height: 80px;
+    width: 15%;
+    display: flex;
+    justify-content: space-between;
+    margin-right: 280px;
+}
+#leftdiv #logo img{
+    height: 80px;
+    width: 80px;
+}
+#twitter{
+    padding-top: 20px;
+}
+#comments{
+    padding-top: 20px;
+}
+#right{
+    /* border:2px solid green; */
+    height: 80px;
+    width: 30%;
+    margin-left: 200px;
+    padding-top: 25px;
+   
+
+
+}
+#right ol{
+   list-style: none;
+   display: flex;
+   gap:30px
+}
+section{
+    /* border:2px solid green; */
+    height: 500px;
+    background-image: url("./assests2/back.svg");
+    background-color: #454647;
+    /* background-size: 99%; */
+}
+#content{
+    color: white;
+    font-weight: 400;
+    font-size: 30px;
+    justify-items: center;
+   
+}
+#content #para1{
+    font-weight: 300;
+    font-size: 30px;
+    padding-right: 260px;
+
+}
+#content #para2{
+    font-weight: 100;
+    font-size: 18px;
+}
+#content #para3{
+    font-size: 18px;
+    font-weight: 100;
+    padding-right: 120px;
+}
+
+#content input{
+    border: 2px solid black;
+    height: 40px;
+    width: 250%;
+    border-radius: 5px;
+    padding-left: 70px;
+    
+   
+}
+#nav2{
+    border:2px solid black;
+    display: flex;
+    height: 50px;
+    width: 100%;
+    margin-top: 12px;
+    font-size: 15px;
+    background-color: #d9643a;
+    padding-top: 10px;
+   
+}
+footer{
+    background-color: #242525;
+    /* border: 2px solid green; */
+    height: 270px;
+    width: 100%;
+    display: flex;
+}
+#emoj{
+    /* border: 2px solid green; */
+    height: 120px;
+    width: 20%;
+    margin-top: 20px;
+    align-items: center;
+    align-content: center;
+    justify-items: center;
+    justify-content: center;
+   
+}
+#twitter{
+   margin-left: 10px;
+    margin-top: -4px;
+}
+#GitHub1{
+    margin-left: 47px;
+    margin-top: -4px;
+}
+#emoj img{
+    height: 60px;
+
+}
+#list {
+    margin-top: 30px;
+    margin-left: 150px;
+    justify-content: space-between;
+    display:flex ;
+    gap:50px;
+}
+#list ol{
+    font-size: 18px;
+    list-style: none;
+}
+#list ol li:first-child{
+    color: gray;
+}
+
+
